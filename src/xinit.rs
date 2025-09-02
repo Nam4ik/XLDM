@@ -12,7 +12,7 @@ use std::{path::Path, collections::HashSet, process::Command};
 // All other plastforms is not supported 
 
 pub fn handle_os() -> Result<u8, io::Error> {
-    match env::consts:OS {
+    match env::consts::OS {
         "linux" => Ok(1),
         "freebsd" => Ok(2), 
         "openbsd" => Ok(2), 
